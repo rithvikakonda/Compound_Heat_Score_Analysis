@@ -1,0 +1,32 @@
+{
+  "risk_level": 2,
+  "risk_label": "High",
+  "emoji": "\ud83d\udfe0",
+  "confidence": 88.3,
+  "probabilities": {
+    "Low": 3.7,
+    "Moderate": 8.0,
+    "High": 88.3
+  },
+  "composite_score": 63.1,
+  "heat_index": 71.3,
+  "humidex": 35.1,
+  "consec_hot_days": 1,
+  "active_compounds": [
+    "Heat + Drought",
+    "Heat + Humidity"
+  ],
+  "advisory": "HIGH HEAT RISK. Limit outdoor activity. Seek cool shelter.",
+  "city": "Hyderabad",
+  "date": "2026-04-17",
+  "is_forecast": false,
+  "raw_obs": {
+    "date": "2026-04-17",
+    "temp_max": 40.7,
+    "temp_min": 27.7,
+    "humidity": 66,
+    "wind": 17.9,
+    "rainfall": 1.5,
+    "aqi": 46.0
+  }
+}

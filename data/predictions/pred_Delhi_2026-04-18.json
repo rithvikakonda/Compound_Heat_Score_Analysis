@@ -1,0 +1,32 @@
+{
+  "city": "Delhi",
+  "date": "2026-04-18",
+  "risk_level": 1,
+  "risk_label": "Moderate",
+  "emoji": "\ud83d\udfe1",
+  "composite_score": 46.7,
+  "confidence": 60.3,
+  "probabilities": {
+    "Low": 34.0,
+    "Moderate": 60.3,
+    "High": 5.7,
+    "Severe": 0.0
+  },
+  "heat_index": 56.4,
+  "humidex": 33.6,
+  "consec_hot_days": 40,
+  "active_compounds": [
+    "Heat + Air Pollution"
+  ],
+  "advisory": "Moderate heat. Stay hydrated. Avoid peak sun (12\u20134 PM). Monitor elderly & children.",
+  "raw_obs": {
+    "date": "2026-04-18",
+    "temp_max": 39.2,
+    "temp_min": 24.9,
+    "humidity": 56,
+    "wind": 6.1,
+    "rainfall": 0.1,
+    "aqi": 155.0
+  },
+  "aqi_source": "Open-Meteo AQ (free)"
+}

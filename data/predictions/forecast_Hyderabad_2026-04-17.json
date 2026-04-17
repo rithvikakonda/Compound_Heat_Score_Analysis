@@ -1,0 +1,199 @@
+[
+  {
+    "days_ahead": 1,
+    "date": "2026-04-18",
+    "risk_level": 1,
+    "risk_label": "Moderate",
+    "emoji": "\ud83d\udfe1",
+    "composite_score": 40.2,
+    "raw_confidence": 77.0,
+    "adj_confidence": 77.0,
+    "decay_factor": 1.0,
+    "reliability": "High",
+    "probabilities": {
+      "Low": 17.7,
+      "Moderate": 77.0,
+      "High": 5.3
+    },
+    "temp_max": 38.9,
+    "humidity": 72.0,
+    "aqi": 44.0,
+    "rainfall": 1.2,
+    "heat_index": 68.4,
+    "consec_hot_days": 0,
+    "active_compounds": [
+      "Heat+Humidity"
+    ],
+    "aqi_is_forecast": true,
+    "city": "Hyderabad",
+    "aqi_source": "forecast"
+  },
+  {
+    "days_ahead": 2,
+    "date": "2026-04-19",
+    "risk_level": 1,
+    "risk_label": "Moderate",
+    "emoji": "\ud83d\udfe1",
+    "composite_score": 40.4,
+    "raw_confidence": 77.7,
+    "adj_confidence": 73.8,
+    "decay_factor": 0.95,
+    "reliability": "High",
+    "probabilities": {
+      "Low": 15.7,
+      "Moderate": 77.7,
+      "High": 6.7
+    },
+    "temp_max": 39.3,
+    "humidity": 68.0,
+    "aqi": 42.0,
+    "rainfall": 2.6,
+    "heat_index": 66.7,
+    "consec_hot_days": 1,
+    "active_compounds": [
+      "Heat+Humidity"
+    ],
+    "aqi_is_forecast": true,
+    "city": "Hyderabad",
+    "aqi_source": "forecast"
+  },
+  {
+    "days_ahead": 3,
+    "date": "2026-04-20",
+    "risk_level": 1,
+    "risk_label": "Moderate",
+    "emoji": "\ud83d\udfe1",
+    "composite_score": 40.3,
+    "raw_confidence": 76.3,
+    "adj_confidence": 67.2,
+    "decay_factor": 0.88,
+    "reliability": "Medium",
+    "probabilities": {
+      "Low": 17.7,
+      "Moderate": 76.3,
+      "High": 6.0
+    },
+    "temp_max": 38.7,
+    "humidity": 77.0,
+    "aqi": 44.0,
+    "rainfall": 0.7,
+    "heat_index": 72.1,
+    "consec_hot_days": 2,
+    "active_compounds": [
+      "Heat+Humidity"
+    ],
+    "aqi_is_forecast": true,
+    "city": "Hyderabad",
+    "aqi_source": "forecast"
+  },
+  {
+    "days_ahead": 4,
+    "date": "2026-04-21",
+    "risk_level": 0,
+    "risk_label": "Low",
+    "emoji": "\ud83d\udfe2",
+    "composite_score": 24.1,
+    "raw_confidence": 91.0,
+    "adj_confidence": 72.8,
+    "decay_factor": 0.8,
+    "reliability": "Medium",
+    "probabilities": {
+      "Low": 91.0,
+      "Moderate": 6.7,
+      "High": 2.3
+    },
+    "temp_max": 37.1,
+    "humidity": 67.0,
+    "aqi": 62.0,
+    "rainfall": 0.6,
+    "heat_index": 56.5,
+    "consec_hot_days": 3,
+    "active_compounds": [],
+    "aqi_is_forecast": true,
+    "city": "Hyderabad",
+    "aqi_source": "forecast"
+  },
+  {
+    "days_ahead": 5,
+    "date": "2026-04-22",
+    "risk_level": 0,
+    "risk_label": "Low",
+    "emoji": "\ud83d\udfe2",
+    "composite_score": 22.0,
+    "raw_confidence": 91.3,
+    "adj_confidence": 65.8,
+    "decay_factor": 0.72,
+    "reliability": "Low",
+    "probabilities": {
+      "Low": 91.3,
+      "Moderate": 6.7,
+      "High": 2.0
+    },
+    "temp_max": 37.1,
+    "humidity": 69.0,
+    "aqi": 0.0,
+    "rainfall": 0.3,
+    "heat_index": 57.9,
+    "consec_hot_days": 4,
+    "active_compounds": [],
+    "aqi_is_forecast": true,
+    "city": "Hyderabad",
+    "aqi_source": "forecast"
+  },
+  {
+    "days_ahead": 6,
+    "date": "2026-04-23",
+    "risk_level": 0,
+    "risk_label": "Low",
+    "emoji": "\ud83d\udfe2",
+    "composite_score": 22.2,
+    "raw_confidence": 89.0,
+    "adj_confidence": 57.0,
+    "decay_factor": 0.64,
+    "reliability": "Low",
+    "probabilities": {
+      "Low": 89.0,
+      "Moderate": 8.0,
+      "High": 3.0
+    },
+    "temp_max": 37.4,
+    "humidity": 64.0,
+    "aqi": 0.0,
+    "rainfall": 0.9,
+    "heat_index": 55.5,
+    "consec_hot_days": 5,
+    "active_compounds": [],
+    "aqi_is_forecast": false,
+    "city": "Hyderabad",
+    "aqi_source": "forecast"
+  },
+  {
+    "days_ahead": 7,
+    "date": "2026-04-24",
+    "risk_level": 1,
+    "risk_label": "Moderate",
+    "emoji": "\ud83d\udfe1",
+    "composite_score": 42.7,
+    "raw_confidence": 72.7,
+    "adj_confidence": 40.7,
+    "decay_factor": 0.56,
+    "reliability": "Low",
+    "probabilities": {
+      "Low": 24.0,
+      "Moderate": 72.7,
+      "High": 3.3
+    },
+    "temp_max": 38.2,
+    "humidity": 74.0,
+    "aqi": 87.0,
+    "rainfall": 0.9,
+    "heat_index": 66.8,
+    "consec_hot_days": 6,
+    "active_compounds": [
+      "Heat+Humidity"
+    ],
+    "aqi_is_forecast": false,
+    "city": "Hyderabad",
+    "aqi_source": "seasonal_avg"
+  }
+]

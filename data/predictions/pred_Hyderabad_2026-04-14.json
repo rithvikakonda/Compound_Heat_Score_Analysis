@@ -1,0 +1,31 @@
+{
+  "city": "Hyderabad",
+  "date": "2026-04-14",
+  "risk_level": 1,
+  "risk_label": "Moderate",
+  "emoji": "\ud83d\udfe1",
+  "composite_score": 45.9,
+  "confidence": 74.3,
+  "probabilities": {
+    "Low": 15.0,
+    "Moderate": 74.3,
+    "High": 10.7
+  },
+  "heat_index": 64.8,
+  "humidex": 34.3,
+  "consec_hot_days": 40,
+  "active_compounds": [
+    "Heat + Humidity"
+  ],
+  "advisory": "Moderate heat. Stay hydrated. Avoid peak sun (12\u20134 PM). Monitor elderly & children.",
+  "raw_obs": {
+    "date": "2026-04-14",
+    "temp_max": 39.9,
+    "temp_min": 27.2,
+    "humidity": 63,
+    "wind": 11.0,
+    "rainfall": 0.5,
+    "aqi": 57.0
+  },
+  "aqi_source": "Open-Meteo AQ (free)"
+}

@@ -1,0 +1,30 @@
+{
+  "risk_level": 1,
+  "risk_label": "Moderate",
+  "emoji": "\ud83d\udfe1",
+  "confidence": 58.3,
+  "probabilities": {
+    "Low": 37.0,
+    "Moderate": 58.3,
+    "High": 4.7,
+    "Severe": 0.0
+  },
+  "composite_score": 46.9,
+  "heat_index": 50.1,
+  "humidex": 32.7,
+  "consec_hot_days": 40,
+  "active_compounds": [],
+  "advisory": "Moderate heat. Stay hydrated. Avoid peak sun hours (12\u20134 PM).",
+  "city": "Delhi",
+  "date": "2026-04-17",
+  "is_forecast": false,
+  "raw_obs": {
+    "date": "2026-04-17",
+    "temp_max": 38.3,
+    "temp_min": 25.5,
+    "humidity": 51,
+    "wind": 9.7,
+    "rainfall": 0.2,
+    "aqi": 168.0
+  }
+}

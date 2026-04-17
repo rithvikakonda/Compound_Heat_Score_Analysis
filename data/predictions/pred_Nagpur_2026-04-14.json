@@ -1,0 +1,30 @@
+{
+  "city": "Nagpur",
+  "date": "2026-04-14",
+  "risk_level": 1,
+  "risk_label": "Moderate",
+  "emoji": "\ud83d\udfe1",
+  "composite_score": 45.0,
+  "confidence": 65.6,
+  "probabilities": {
+    "Low": 6.3,
+    "Moderate": 65.6,
+    "High": 28.0,
+    "Severe": 0.0
+  },
+  "heat_index": 57.9,
+  "humidex": 34.0,
+  "consec_hot_days": 40,
+  "active_compounds": [],
+  "advisory": "Moderate heat. Stay hydrated. Avoid peak sun (12\u20134 PM). Monitor elderly & children.",
+  "raw_obs": {
+    "date": "2026-04-14",
+    "temp_max": 39.6,
+    "temp_min": 25.5,
+    "humidity": 56,
+    "wind": 5.7,
+    "rainfall": 0,
+    "aqi": 51.0
+  },
+  "aqi_source": "Open-Meteo AQ (free)"
+}

@@ -1,0 +1,130 @@
+{
+  "all": {
+    "LogisticRegression": {
+      "Accuracy": 0.9746,
+      "Macro F1": 0.9253,
+      "Weighted F1": 0.9759,
+      "ROC-AUC": 0.9991
+    },
+    "RandomForest": {
+      "Accuracy": 0.9995,
+      "Macro F1": 0.9985,
+      "Weighted F1": 0.9995,
+      "ROC-AUC": 1.0
+    },
+    "XGBoost": {
+      "Accuracy": 0.9975,
+      "Macro F1": 0.9889,
+      "Weighted F1": 0.9975,
+      "ROC-AUC": 0.9999
+    },
+    "LightGBM": {
+      "Accuracy": 0.9964,
+      "Macro F1": 0.9826,
+      "Weighted F1": 0.9964,
+      "ROC-AUC": 1.0
+    },
+    "Ensemble": {
+      "Accuracy": 0.9985,
+      "Macro F1": 0.9909,
+      "Weighted F1": 0.9985,
+      "ROC-AUC": 1.0
+    }
+  },
+  "Delhi": {
+    "LogisticRegression": {
+      "Accuracy": 0.968,
+      "Macro F1": 0.9095,
+      "Weighted F1": 0.9693,
+      "ROC-AUC": 0.9982
+    },
+    "RandomForest": {
+      "Accuracy": 0.9985,
+      "Macro F1": 0.997,
+      "Weighted F1": 0.9985,
+      "ROC-AUC": 1.0
+    },
+    "XGBoost": {
+      "Accuracy": 0.997,
+      "Macro F1": 0.9941,
+      "Weighted F1": 0.997,
+      "ROC-AUC": 1.0
+    },
+    "LightGBM": {
+      "Accuracy": 0.9939,
+      "Macro F1": 0.9856,
+      "Weighted F1": 0.9939,
+      "ROC-AUC": 0.9999
+    },
+    "Ensemble": {
+      "Accuracy": 0.9985,
+      "Macro F1": 0.997,
+      "Weighted F1": 0.9985,
+      "ROC-AUC": 1.0
+    }
+  },
+  "Hyderabad": {
+    "LogisticRegression": {
+      "Accuracy": 0.9772,
+      "Macro F1": 0.9373,
+      "Weighted F1": 0.9779,
+      "ROC-AUC": 0.9989
+    },
+    "RandomForest": {
+      "Accuracy": 1.0,
+      "Macro F1": 1.0,
+      "Weighted F1": 1.0,
+      "ROC-AUC": 1.0
+    },
+    "XGBoost": {
+      "Accuracy": 0.997,
+      "Macro F1": 0.9902,
+      "Weighted F1": 0.9969,
+      "ROC-AUC": 1.0
+    },
+    "LightGBM": {
+      "Accuracy": 0.9954,
+      "Macro F1": 0.989,
+      "Weighted F1": 0.9954,
+      "ROC-AUC": 0.9999
+    },
+    "Ensemble": {
+      "Accuracy": 0.9985,
+      "Macro F1": 0.9964,
+      "Weighted F1": 0.9985,
+      "ROC-AUC": 1.0
+    }
+  },
+  "Nagpur": {
+    "LogisticRegression": {
+      "Accuracy": 0.9696,
+      "Macro F1": 0.9028,
+      "Weighted F1": 0.9712,
+      "ROC-AUC": 0.999
+    },
+    "RandomForest": {
+      "Accuracy": 0.9985,
+      "Macro F1": 0.9947,
+      "Weighted F1": 0.9985,
+      "ROC-AUC": 1.0
+    },
+    "XGBoost": {
+      "Accuracy": 0.9954,
+      "Macro F1": 0.9802,
+      "Weighted F1": 0.9954,
+      "ROC-AUC": 0.9999
+    },
+    "LightGBM": {
+      "Accuracy": 0.997,
+      "Macro F1": 0.9907,
+      "Weighted F1": 0.997,
+      "ROC-AUC": 0.9994
+    },
+    "Ensemble": {
+      "Accuracy": 0.997,
+      "Macro F1": 0.9907,
+      "Weighted F1": 0.997,
+      "ROC-AUC": 1.0
+    }
+  }
+}

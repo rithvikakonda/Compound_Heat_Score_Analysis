@@ -1,0 +1,30 @@
+{
+  "city": "Nagpur",
+  "date": "2026-04-15",
+  "risk_level": 2,
+  "risk_label": "High",
+  "emoji": "\ud83d\udfe0",
+  "composite_score": 63.9,
+  "confidence": 96.0,
+  "probabilities": {
+    "Low": 1.7,
+    "Moderate": 2.3,
+    "High": 96.0,
+    "Severe": 0.0
+  },
+  "heat_index": 62.7,
+  "humidex": 35.5,
+  "consec_hot_days": 1,
+  "active_compounds": [],
+  "advisory": "HIGH HEAT RISK. Limit outdoor activity. Seek cool shelter. Watch for heat exhaustion.",
+  "raw_obs": {
+    "date": "2026-04-15",
+    "temp_max": 41.1,
+    "temp_min": 24.1,
+    "humidity": 55,
+    "wind": 14.8,
+    "rainfall": 0,
+    "aqi": 21.0
+  },
+  "aqi_source": "Open-Meteo AQ (free)"
+}
